@@ -1,8 +1,8 @@
 cask("tuna") do
-  version("0.115")
-  sha256("41dae81a2edc227772bdf90f2ee49c13dbb88f43fe35b361df2ac5537fb409dd")
+  version("0.116")
+  sha256("808617a44b09b9ef7ef2bbc6f2c3ce8ed708ab01ad4879bb7b59e6d1d7eb98e3")
 
-  url("https://tunaformac.com/download/releases/2456")
+  url("https://tunaformac.com/download/releases/2469")
   name("Tuna")
   desc("Modern launcher")
   homepage("https://tunaformac.com/")
