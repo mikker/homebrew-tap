@@ -1,6 +1,6 @@
 cask "dinky" do
-  version "0.31"
-  sha256 "0c114ea7a2842526adab3fdfd833f9aa35212e1f76ab4eb5960ae23cd4ac0f61"
+  version "0.32"
+  sha256 "7cb01c81326cffaefdba6053e7e26c30220856ef126ef7db807494fe7d71714d"
 
   url "https://github.com/mikker/Dinky/releases/download/v#{version}/dinky.app.zip"
   name "dinky"
